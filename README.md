@@ -1,6 +1,6 @@
 # Hola, soy Francisco 👋
 
-Estudiante de Informática en Montevideo, Uruguay. Termino el Bachillerato Tecnológico en TI (ESI–Buceo, UTU) y en marzo de 2027 empiezo Ingeniería en Sistemas en la Universidad ORT.
+Estudiante de Informática en Montevideo, Uruguay. Terminé el Bachillerato Tecnológico en TI (ESI–Buceo, UTU) y en marzo de 2027 empiezo Ingeniería en Sistemas en la Universidad ORT.
 
 Busco mi primera experiencia en desarrollo, QA/testing o soporte, part-time de tarde, en Montevideo o remoto.
 
@@ -15,7 +15,7 @@ Busco mi primera experiencia en desarrollo, QA/testing o soporte, part-time de t
 
 ## Tecnologías
 
-Java · PHP · SQL · JavaScript · HTML/CSS · Python · Bash · MariaDB/MySQL · APIs REST · Postman · Linux (Rocky) · Git · Scrum
+Java · PHP · SQL · JavaScript · HTML/CSS · Bash · MariaDB/MySQL · APIs REST · Postman · Linux (Rocky) · Git · Scrum
 
 ## Contacto
 
